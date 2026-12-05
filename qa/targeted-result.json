@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "lessonVariants": 21,
+  "placementQuestions": 18,
+  "practiceQuestions": 6,
+  "viewports": [
+    320,
+    390,
+    768,
+    1440
+  ],
+  "consoleErrors": [],
+  "externalRequests": [],
+  "realBootProgress": true,
+  "bootFailureRetry": true,
+  "uniformChoiceStyles": true,
+  "deepExplanationReturnsToPractice": true
+}

@@ -1,0 +1,11 @@
+{
+  "version": "0.3.0",
+  "package": "studio.cavii.mathema",
+  "versionCode": 3,
+  "sameCertificateAs02": true,
+  "noInternetPermission": true,
+  "bundledAssetsMatchDist": 17,
+  "bytes": 4663013,
+  "sha256": "e5a712838310857df470d9dbf9b26232a018a02fc5d361186a750d8fddd17a2d",
+  "certificateSha256": "1d7b04fe09c326684f0c067a815ba711edc0d4cf8a77cade596e3365fa1ec3db"
+}

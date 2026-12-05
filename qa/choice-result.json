@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "cases": 172,
+  "width": 320,
+  "allSkills": 85,
+  "modes": [
+    "placement",
+    "practice"
+  ],
+  "integerFraction": true,
+  "consoleErrors": []
+}
